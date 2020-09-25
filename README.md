@@ -21,7 +21,7 @@ Syntax highlighted code block
 1. Numbered
 2. List
 
-Groceries: https://1drv.ms/x/s!AilmDQY9_Q5NlC8-f8pP8ZNlyqJy?e=4safVP
+Groceries: GroceryInventory_Aug262020.csv
 
 **Bold** and _Italic_ and `Code` text
 
